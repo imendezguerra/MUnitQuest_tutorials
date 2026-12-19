@@ -713,7 +713,7 @@ def _validate_prediction_log(
                                     ValidationItem(
                                         code="INVALID_DATATYPE_LOGFILE",
                                         location=logfile,
-                                        issueMessage=f"Data type of {k} is expected to be {v["type"]} for {key} at index {i}"
+                                        issueMessage=f"Data type of {k} is expected to be {v['type']} for {key} at index {i}"
                                     ).itemize()
                                 )
                             elif generated_by[k] in ["", "n/a", None]:
@@ -743,7 +743,7 @@ def _validate_prediction_log(
                         ValidationItem(
                             code="INVALID_DATATYPE_LOGFILE",
                             location=logfile,
-                            issueMessage=f"Data type of {key} is expected to be {schema[key]["type"]}"
+                            issueMessage=f"Data type of {key} is expected to be {schema[key]['type']}"
                         ).itemize()
                     )
                 elif not "Runtime" in data.keys():
